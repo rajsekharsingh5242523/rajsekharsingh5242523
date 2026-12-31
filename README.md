@@ -4,94 +4,88 @@
 
 ---
 
+# Rajsekhar Singh
+
+**B.Tech CSE (AI & Data Engineering) @ VIT Vellore**  
+Expected Graduation: 2029 · CGPA: 8.54/10
 
 ---
 
-```
-██████╗  █████╗      ██╗███████╗███████╗██╗  ██╗██╗  ██╗ █████╗ ██████╗
-██╔══██╗██╔══██╗     ██║██╔════╝██╔════╝██║ ██╔╝██║  ██║██╔══██╗██╔══██╗
-██████╔╝███████║     ██║███████╗█████╗  █████╔╝ ███████║███████║██████╔╝
-██╔══██╗██╔══██║██   ██║╚════██║██╔══╝  ██╔═██╗ ██╔══██║██╔══██║██╔══██╗
-██║  ██║██║  ██║╚█████╔╝███████║███████╗██║  ██╗██║  ██║██║  ██║██║  ██║
-╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝ ╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
-
-███████╗██╗███╗   ██╗ ██████╗ ██╗  ██╗
-██╔════╝██║████╗  ██║██╔════╝ ██║  ██║
-███████╗██║██╔██╗ ██║██║  ███╗███████║
-╚════██║██║██║╚██╗██║██║   ██║██╔══██║
-███████║██║██║ ╚████║╚██████╔╝██║  ██║
-╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝
-
-  OS: BTech Data Science, 2rd yr
-  Host: University AI/ML Club — Core Member
-  Kernel: Python 3.x / SQL / GCP
-  Languages.Programming: Python, SQL, C++
-  Languages.Human: English, Hindi, 日本語 (JLPT in progress)
-  Memory: CGPA 8.54 / 10
-  Uptime: building toward a Japan-based Data Engineering internship
-
-```
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rajsekharsingh5242523&label=PROFILE+VIEWS&color=00FF9C&style=for-the-badge&labelColor=0d1117" />
-</p>
-
----
-
-### 📡 Currently
+### Focus Areas
 
 ```yaml
-learning:      [DSA — arrays/hashing → trees → graphs → DP, GCP data services]
-building:      Sales EDA pipeline — pandas dtype/chunksize, seaborn, rolling insights
-targeting:     Google Professional Data Engineer certification (retake, winter)
-chasing:       an internship pipeline into Japan's tech industry
-club_role:     AI/ML club — reviews & event ops
+focus:
+  - Data Engineering
+  - Applied Machine Learning
+  - Data Science
+  - Cloud Computing
 ```
 
----
+### Technical Toolkit
 
-### 🛠 Featured builds
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[Kubernetes-Auto-Healing-AI-Agent](https://github.com/rajsekharsingh5242523/rajsekharsingh5242523-Kubernetes-Auto-Healing-AI_Agent)** | AI-assisted SRE agent — detects OOMKilled/restart-loop incidents in a cluster, builds incident context, and produces policy-gated, human-readable root-cause reports (no silent auto-remediation) | Python, Kubernetes (kind), LLM reasoning |
-| **[BhoomiSeva — DEBUGGERS_INNOHACK](https://github.com/Lakshya0023/DEBUGGERS_INNOHACK)** | Full-stack digital land-record & grievance-redressal platform — interactive map, ownership history, price trends, admin analytics | Flask, SQLite, Leaflet.js, Chart.js |
-| **[DreamHack — DHARMACODE](https://github.com/zenithrastogi8899-glitch/DHARMACODE)** | AI-powered dream interpreter & visualizer, built at a hackathon using Gemini | HTML/JS, Gemini API |
-| **[Fraud Detection Models](https://github.com/rajsekharsingh5242523/project)** | Exploratory fraud-detection modeling notebook | Python, Colab |
-| **[GridSense (contributor)](https://github.com/yadavbibek-cloud/Mavericks)** | Cascading power-grid failure prediction — GNN risk modeling, Granger root-cause attribution, conformal uncertainty, what-if mitigation | PyTorch, FastAPI, Next.js |
-
----
-
-### ⚙️ Toolbelt
+| Area | Technologies |
+|---|---|
+| **Programming** | Python, C++, SQL, Java |
+| **Machine Learning** | PyTorch, scikit-learn, pandas, NumPy |
+| **Data** | PostgreSQL, data analysis, data processing |
+| **Cloud & Infrastructure** | Google Cloud, Docker, Kubernetes |
+| **Development** | FastAPI, React, Git, GitHub |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,git,github,linux,vscode,figma,html,css,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,postgresql,fastapi,react,git,github,docker,kubernetes,gcp&theme=dark" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 </p>
-
 
 ---
 
-### 🐍 Contribution graph
+### Currently Building
+
+| Project | Focus |
+|---|---|
+| **GridSense** | Graph-based power-grid failure prediction |
+| **Plastic-Litter Research** | Segmentation and waste-hotspot prioritisation |
+| **Kubernetes Auto-Healing AI Agent** | AI-assisted Kubernetes reliability and incident analysis |
+| **Applied Data Engineering and ML** | End-to-end data pipelines and machine learning projects |
+
+---
+
+### Community
+
+Junior Core Member, **AI/ML — roboVITics**, VIT Vellore
+
+---
+
+### Certifications & Achievements
+
+- **NPTEL:** Understanding Incubation and Entrepreneurship — **92/100**
+- **ICAT:** Score 57 · All India Rank 1703 · Eligible for Internship Allocation
+- **Deloitte Australia Technology Job Simulation** — Forage
+
+---
+
+### Career Interests
+
+`Data Engineering` · `Machine Learning Engineering` · `Data Science` · `Cloud Platforms`
+
+---
+
+### Contribution Graph
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/rajsekharsingh5242523/rajsekharsingh5242523/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
----
-
 <p align="center">
-  <img src="https://img.shields.io/badge/build-in%20progress-00FF9C?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://komarev.com/ghpvc/?username=rajsekharsingh5242523&label=PROFILE+VIEWS&color=00FF9C&style=for-the-badge&labelColor=0d1117" />
 </p>
 
 <p align="center">
-  <em>"the present is the cheap part — the compound interest is in the reps you put in before anyone's watching."</em>
+  <img src="https://img.shields.io/badge/build-in%20progress-00FF9C?style=for-the-badge&labelColor=0d1117" />
 </p>
