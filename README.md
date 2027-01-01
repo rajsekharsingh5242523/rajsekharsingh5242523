@@ -29,10 +29,10 @@ focus:
 | **Machine Learning** | PyTorch, scikit-learn, pandas, NumPy |
 | **Data** | PostgreSQL, data analysis, data processing |
 | **Cloud & Infrastructure** | Google Cloud, Docker, Kubernetes |
-| **Development** | FastAPI, React, Git, GitHub |
+| **Development** | Git, GitHub |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,postgresql,fastapi,react,git,github,docker,kubernetes,gcp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,postgresql,git,github,docker,kubernetes,gcp&theme=dark" />
 </p>
 
 <p align="center">
