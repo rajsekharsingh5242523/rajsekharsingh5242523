@@ -7,7 +7,7 @@
 # Rajsekhar Singh
 
 **B.Tech CSE (AI & Data Engineering) @ VIT Vellore**  
-Expected Graduation: 2029 · CGPA: 8.54/10
+Expected Graduation: 2029 · CGPA: 8.14/10
 
 ---
 
